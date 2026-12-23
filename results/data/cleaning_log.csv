@@ -1,0 +1,19 @@
+stage,removed,remaining
+Raw,0,1458644
+Exact duplicates,0,1458644
+Missing ID,0,1458644
+Conflicting IDs,0,1458644
+Invalid core fields or local times,2,1458642
+Same trip under different IDs,7,1458635
+Outside study period,0,1458635
+"Outside 60–10,800 whole seconds",10704,1447931
+Duration differs from elapsed time,86,1447845
+Passengers outside 1–6,19,1447826
+Outside NYC box at pickup,117,1447709
+Outside NYC box at dropoff,738,1446971
+Outside TLC service polygons at pickup,552,1446419
+Outside TLC service polygons at dropoff,2142,1444277
+Straight-line speed above 100 km/h,28,1444249
+Under 0.5 km/h for at least 30 min,730,1443519
+Weather joined,0,1443519
+Set aside boundary gaps,2534,1440985

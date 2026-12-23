@@ -1,0 +1,65 @@
+﻿Index,Feature,Source,Definition,Before,After
+0,passenger_count,passenger_count,"Declared riders, 1 to 6",1,-0.5065981149673462
+1,haversine_km,haversine_km,"Straight-line distance along the Earth's surface, km",7.9500766,1.1904352903366089
+2,grid_km,grid_km,"North to south plus east to west displacement, km",10.591507,1.2169709205627441
+3,log_km,log_km,Natural log of 1 + great-circle km,2.1916621,1.524352788925171
+4,bearing_sin,bearing_sin,East to west component of the initial direction,-0.42869255,-0.7299016714096069
+5,bearing_cos,bearing_cos,North to south component of the initial direction,0.90345043,1.1572843790054321
+6,hour_sin,hour_sin,sin component of cyclic hour,0,0.3303283154964447
+7,hour_cos,hour_cos,cos component of cyclic hour,1,1.4752354621887207
+8,weekday_sin,weekday_sin,sin component of cyclic weekday,0.7818315,1.1226344108581543
+9,weekday_cos,weekday_cos,cos component of cyclic weekday,0.6234898,0.9600157141685486
+10,is_weekend,is_weekend,Saturday or Sunday,0,-0.6349520683288574
+11,is_rush,is_rush,Weekday pickup at 07–09 or 16–18 inclusive,0,-0.5385686755180359
+12,is_holiday,is_holiday,Observed US federal holiday,0,-0.1507653146982193
+13,jfk,jfk,Either endpoint in JFK airport zone,1,5.910913944244385
+14,lga,lga,Either endpoint in LGA airport zone,0,-0.19341398775577545
+15,ewr,ewr,Either endpoint in EWR airport zone,0,-0.040157146751880646
+16,temp_c,temp_c,Air temperature in °C,10,0.43128702044487
+17,wind_kmh,wind_kmh,Wind speed in km/h,22.530815,0.3601728677749634
+18,visibility_km,visibility_km,Horizontal visibility in km,16.093439,0.27905377745628357
+19,precip_mm,precip_mm,Prior hourly precipitation in mm,0,-0.15878525376319885
+20,precip_3h_mm,precip_3h_mm,Sum of last three available hourly slots in mm,0,-0.19852805137634277
+21,rain,rain,Reported rain or drizzle,0,-0.25868329405784607
+22,snow,snow,Reported snow,0,-0.15097330510616302
+23,weather_gap,weather_gap,Missing station report or field before fill,0,-0.08016252517700195
+24,traffic_kmh,traffic_kmh,"Historical smoothed speed for pickup zone and hour of week, km/h",28.102301,4.766552925109863
+25,traffic_eta_log,traffic_eta_log,Log of one plus distance-based seconds using the historical speed,6.9270005,0.6369950175285339
+26,vendor_id_1,vendor_id,"Meter provider code, 0 if unknown · 1",1,1.0
+27,vendor_id_2,vendor_id,"Meter provider code, 0 if unknown · 2",1,0.0
+28,pickup_borough_Bronx,pickup_borough,Origin TLC borough · Bronx,Queens,0.0
+29,pickup_borough_Brooklyn,pickup_borough,Origin TLC borough · Brooklyn,Queens,0.0
+30,pickup_borough_EWR,pickup_borough,Origin TLC borough · EWR,Queens,0.0
+31,pickup_borough_Manhattan,pickup_borough,Origin TLC borough · Manhattan,Queens,0.0
+32,pickup_borough_Queens,pickup_borough,Origin TLC borough · Queens,Queens,1.0
+33,pickup_borough_Staten Island,pickup_borough,Origin TLC borough · Staten Island,Queens,0.0
+34,dropoff_borough_Bronx,dropoff_borough,Requested destination proxy TLC borough · Bronx,Queens,0.0
+35,dropoff_borough_Brooklyn,dropoff_borough,Requested destination proxy TLC borough · Brooklyn,Queens,0.0
+36,dropoff_borough_EWR,dropoff_borough,Requested destination proxy TLC borough · EWR,Queens,0.0
+37,dropoff_borough_Manhattan,dropoff_borough,Requested destination proxy TLC borough · Manhattan,Queens,0.0
+38,dropoff_borough_Queens,dropoff_borough,Requested destination proxy TLC borough · Queens,Queens,1.0
+39,dropoff_borough_Staten Island,dropoff_borough,Requested destination proxy TLC borough · Staten Island,Queens,0.0
+40,pickup_area_Bronx,pickup_area,Nearest fixed reference point to the pickup · Bronx,JFK,0.0
+41,pickup_area_Brooklyn,pickup_area,Nearest fixed reference point to the pickup · Brooklyn,JFK,0.0
+42,pickup_area_Harlem,pickup_area,Nearest fixed reference point to the pickup · Harlem,JFK,0.0
+43,pickup_area_JFK,pickup_area,Nearest fixed reference point to the pickup · JFK,JFK,1.0
+44,pickup_area_LaGuardia,pickup_area,Nearest fixed reference point to the pickup · LaGuardia,JFK,0.0
+45,pickup_area_Lower_Manhattan,pickup_area,Nearest fixed reference point to the pickup · Lower_Manhattan,JFK,0.0
+46,pickup_area_Midtown_East,pickup_area,Nearest fixed reference point to the pickup · Midtown_East,JFK,0.0
+47,pickup_area_Midtown_West,pickup_area,Nearest fixed reference point to the pickup · Midtown_West,JFK,0.0
+48,pickup_area_Newark,pickup_area,Nearest fixed reference point to the pickup · Newark,JFK,0.0
+49,pickup_area_Upper_East,pickup_area,Nearest fixed reference point to the pickup · Upper_East,JFK,0.0
+50,pickup_area_Upper_West,pickup_area,Nearest fixed reference point to the pickup · Upper_West,JFK,0.0
+51,pickup_area_Village,pickup_area,Nearest fixed reference point to the pickup · Village,JFK,0.0
+52,dropoff_area_Bronx,dropoff_area,Nearest fixed reference point to the requested destination · Bronx,LaGuardia,0.0
+53,dropoff_area_Brooklyn,dropoff_area,Nearest fixed reference point to the requested destination · Brooklyn,LaGuardia,0.0
+54,dropoff_area_Harlem,dropoff_area,Nearest fixed reference point to the requested destination · Harlem,LaGuardia,0.0
+55,dropoff_area_JFK,dropoff_area,Nearest fixed reference point to the requested destination · JFK,LaGuardia,0.0
+56,dropoff_area_LaGuardia,dropoff_area,Nearest fixed reference point to the requested destination · LaGuardia,LaGuardia,1.0
+57,dropoff_area_Lower_Manhattan,dropoff_area,Nearest fixed reference point to the requested destination · Lower_Manhattan,LaGuardia,0.0
+58,dropoff_area_Midtown_East,dropoff_area,Nearest fixed reference point to the requested destination · Midtown_East,LaGuardia,0.0
+59,dropoff_area_Midtown_West,dropoff_area,Nearest fixed reference point to the requested destination · Midtown_West,LaGuardia,0.0
+60,dropoff_area_Newark,dropoff_area,Nearest fixed reference point to the requested destination · Newark,LaGuardia,0.0
+61,dropoff_area_Upper_East,dropoff_area,Nearest fixed reference point to the requested destination · Upper_East,LaGuardia,0.0
+62,dropoff_area_Upper_West,dropoff_area,Nearest fixed reference point to the requested destination · Upper_West,LaGuardia,0.0
+63,dropoff_area_Village,dropoff_area,Nearest fixed reference point to the requested destination · Village,LaGuardia,0.0
