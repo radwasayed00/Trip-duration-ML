@@ -1,0 +1,5 @@
+{
+  "rule": "maximum(raw_prediction, 60.0)",
+  "floor_seconds": 60.0,
+  "note": "Optional post-processing; saved estimators return raw predictions."
+}
