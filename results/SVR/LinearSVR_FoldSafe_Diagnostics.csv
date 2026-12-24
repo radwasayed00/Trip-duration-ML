@@ -1,0 +1,3 @@
+Dataset,Negative Predictions,Negative Prediction %,Mean Residual (s),Median Absolute Error (s),90th Percentile Absolute Error (s)
+Training,975,0.4875,10.591990294297007,159.02770542979752,457.1828486474903
+Validation,321,0.642,55.41771595232798,169.8529059122401,519.3107306192652

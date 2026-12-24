@@ -1,0 +1,17 @@
+{
+  "preferred_model": "Fold-Safe Tuned LinearSVR Pipeline",
+  "best_parameters": {
+    "C": 100,
+    "epsilon": 250
+  },
+  "best_cv_rmse_seconds": 340.5557,
+  "may_validation_rmse_seconds": 395.7577,
+  "may_validation_r2": 0.6845,
+  "training_rows": 200000,
+  "may_validation_rows": 50000,
+  "features": 64,
+  "target_unit": "seconds",
+  "cv_folds": 3,
+  "fold_gap_hours": 3,
+  "june_test_used": false
+}
