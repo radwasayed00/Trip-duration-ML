@@ -1,0 +1,5 @@
+{
+  "model__ccp_alpha": 0.0,
+  "model__max_depth": 15,
+  "model__min_samples_leaf": 80
+}
